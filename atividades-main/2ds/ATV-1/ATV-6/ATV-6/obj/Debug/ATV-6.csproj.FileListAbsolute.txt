@@ -1,0 +1,7 @@
+C:\Users\lab2087\source\repos\2ds\ATV-1\ATV-6\ATV-6\bin\Debug\ATV-6.exe.config
+C:\Users\lab2087\source\repos\2ds\ATV-1\ATV-6\ATV-6\bin\Debug\ATV-6.exe
+C:\Users\lab2087\source\repos\2ds\ATV-1\ATV-6\ATV-6\bin\Debug\ATV-6.pdb
+C:\Users\lab2087\source\repos\2ds\ATV-1\ATV-6\ATV-6\obj\Debug\ATV-6.csproj.AssemblyReference.cache
+C:\Users\lab2087\source\repos\2ds\ATV-1\ATV-6\ATV-6\obj\Debug\ATV-6.csproj.CoreCompileInputs.cache
+C:\Users\lab2087\source\repos\2ds\ATV-1\ATV-6\ATV-6\obj\Debug\ATV-6.exe
+C:\Users\lab2087\source\repos\2ds\ATV-1\ATV-6\ATV-6\obj\Debug\ATV-6.pdb
